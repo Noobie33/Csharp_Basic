@@ -1,0 +1,8 @@
+D:\C# code\NumBetween0n1\NumBetween0n1\obj\Debug\NumBetween0n1.csproj.AssemblyReference.cache
+D:\C# code\NumBetween0n1\NumBetween0n1\obj\Debug\NumBetween0n1.csproj.CoreCompileInputs.cache
+D:\C# code\NumBetween0n1\NumBetween0n1\bin\Debug\NumBetween0n1.exe.config
+D:\C# code\NumBetween0n1\NumBetween0n1\bin\Debug\NumBetween0n1.exe
+D:\C# code\NumBetween0n1\NumBetween0n1\bin\Debug\NumBetween0n1.pdb
+D:\C# code\NumBetween0n1\NumBetween0n1\obj\Debug\NumBetween0n1.exe
+D:\C# code\NumBetween0n1\NumBetween0n1\obj\Debug\NumBetween0n1.pdb
+D:\C# code\NumBetween0n1\NumBetween0n1\obj\Debug\NumBetween0n1.exe.config
