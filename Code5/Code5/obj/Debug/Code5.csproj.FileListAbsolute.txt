@@ -1,0 +1,8 @@
+D:\C# code\Code5\Code5\bin\Debug\Code5.exe.config
+D:\C# code\Code5\Code5\bin\Debug\Code5.exe
+D:\C# code\Code5\Code5\bin\Debug\Code5.pdb
+D:\C# code\Code5\Code5\obj\Debug\Code5.csproj.AssemblyReference.cache
+D:\C# code\Code5\Code5\obj\Debug\Code5.csproj.CoreCompileInputs.cache
+D:\C# code\Code5\Code5\obj\Debug\Code5.exe
+D:\C# code\Code5\Code5\obj\Debug\Code5.pdb
+D:\C# code\Code5\Code5\obj\Debug\Code5.exe.config

@@ -1,0 +1,7 @@
+D:\C# code\Code2\Code2\bin\Debug\Code2.exe.config
+D:\C# code\Code2\Code2\bin\Debug\Code2.exe
+D:\C# code\Code2\Code2\bin\Debug\Code2.pdb
+D:\C# code\Code2\Code2\obj\Debug\Code2.csproj.AssemblyReference.cache
+D:\C# code\Code2\Code2\obj\Debug\Code2.csproj.CoreCompileInputs.cache
+D:\C# code\Code2\Code2\obj\Debug\Code2.exe
+D:\C# code\Code2\Code2\obj\Debug\Code2.pdb

@@ -1,0 +1,8 @@
+D:\C# code\Code3\Code3\bin\Debug\Code3.exe.config
+D:\C# code\Code3\Code3\bin\Debug\Code3.exe
+D:\C# code\Code3\Code3\bin\Debug\Code3.pdb
+D:\C# code\Code3\Code3\obj\Debug\Code3.csproj.AssemblyReference.cache
+D:\C# code\Code3\Code3\obj\Debug\Code3.csproj.CoreCompileInputs.cache
+D:\C# code\Code3\Code3\obj\Debug\Code3.exe
+D:\C# code\Code3\Code3\obj\Debug\Code3.pdb
+D:\C# code\Code3\Code3\obj\Debug\Code3.exe.config

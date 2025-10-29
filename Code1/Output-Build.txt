@@ -1,0 +1,5 @@
+﻿Build started at 8:45 AM...
+1>------ Build started: Project: Code1, Configuration: Debug Any CPU ------
+1>  Code1 -> D:\C# code\Code1\Code1\bin\Debug\Code1.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 8:46 AM and took 10.875 seconds ==========

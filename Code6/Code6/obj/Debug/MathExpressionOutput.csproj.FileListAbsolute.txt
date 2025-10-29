@@ -1,0 +1,8 @@
+D:\C# code\Code6\Code6\bin\Debug\Code6.exe.config
+D:\C# code\Code6\Code6\bin\Debug\Code6.exe
+D:\C# code\Code6\Code6\bin\Debug\Code6.pdb
+D:\C# code\Code6\Code6\obj\Debug\MathExpressionOutput.csproj.AssemblyReference.cache
+D:\C# code\Code6\Code6\obj\Debug\Code6.exe.config
+D:\C# code\Code6\Code6\obj\Debug\MathExpressionOutput.csproj.CoreCompileInputs.cache
+D:\C# code\Code6\Code6\obj\Debug\Code6.exe
+D:\C# code\Code6\Code6\obj\Debug\Code6.pdb

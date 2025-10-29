@@ -1,0 +1,8 @@
+D:\C# code\CompareNumber\CompareNumber\bin\Debug\CompareNumber.exe.config
+D:\C# code\CompareNumber\CompareNumber\bin\Debug\CompareNumber.exe
+D:\C# code\CompareNumber\CompareNumber\bin\Debug\CompareNumber.pdb
+D:\C# code\CompareNumber\CompareNumber\obj\Debug\CompareNumber.csproj.AssemblyReference.cache
+D:\C# code\CompareNumber\CompareNumber\obj\Debug\CompareNumber.csproj.CoreCompileInputs.cache
+D:\C# code\CompareNumber\CompareNumber\obj\Debug\CompareNumber.exe
+D:\C# code\CompareNumber\CompareNumber\obj\Debug\CompareNumber.pdb
+D:\C# code\CompareNumber\CompareNumber\obj\Debug\CompareNumber.exe.config

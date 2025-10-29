@@ -1,0 +1,8 @@
+D:\C# code\Code1\Code1\bin\Debug\Code1.exe.config
+D:\C# code\Code1\Code1\bin\Debug\Code1.exe
+D:\C# code\Code1\Code1\bin\Debug\Code1.pdb
+D:\C# code\Code1\Code1\obj\Debug\PrintHello.csproj.AssemblyReference.cache
+D:\C# code\Code1\Code1\obj\Debug\Code1.exe.config
+D:\C# code\Code1\Code1\obj\Debug\PrintHello.csproj.CoreCompileInputs.cache
+D:\C# code\Code1\Code1\obj\Debug\Code1.exe
+D:\C# code\Code1\Code1\obj\Debug\Code1.pdb
