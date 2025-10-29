@@ -1,0 +1,8 @@
+D:\C# code\ReverseString\ReverseString\obj\Debug\ReverseString.csproj.AssemblyReference.cache
+D:\C# code\ReverseString\ReverseString\obj\Debug\ReverseString.csproj.CoreCompileInputs.cache
+D:\C# code\ReverseString\ReverseString\bin\Debug\ReverseString.exe.config
+D:\C# code\ReverseString\ReverseString\bin\Debug\ReverseString.exe
+D:\C# code\ReverseString\ReverseString\bin\Debug\ReverseString.pdb
+D:\C# code\ReverseString\ReverseString\obj\Debug\ReverseString.exe
+D:\C# code\ReverseString\ReverseString\obj\Debug\ReverseString.pdb
+D:\C# code\ReverseString\ReverseString\obj\Debug\ReverseString.exe.config
